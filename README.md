@@ -25,11 +25,11 @@ Module 7 brought these ideas together in an enterprise setting, covering task au
 These projects followed the same steps I would use on a real job: define the business question, prepare the data, build and test a model, check whether the results are reliable, and explain what they mean. The simulations taught me to report risk as a range of outcomes instead of a single number. The clustering and automation projects showed how models can support marketing, operations, and finance teams. The drift monitoring project taught me that a model that works today can lose accuracy over time, so it needs regular checks. Together, these skills prepare me for ML and analytics roles where I need to build models, explain them clearly, and keep them working in production.<br>
 
 <br>
-**AI Statement**<br>
+<b>AI Statement</b><br>
 I used generative AI as a learning and productivity tool across these projects. In Module 1, I wrote a structured prompt and used Gemini in Google Colab to generate starter code for a synthetic e-commerce dataset, which I then ran and reviewed myself. In Modules 2 and 3, AI helped me understand the assignment requirements, explain statistical concepts, create graphs, and fix coding errors. In Modules 4, 5, 6, and 7, I used ChatGPT to help me understand concepts such as probability, K-Means clustering, PCA, model drift, and ROI, check my code for errors, and improve how I explained my results. In every project, I wrote or reviewed the code, ran it in Google Colab, and checked the outputs against the data before using them. The analysis, interpretations, recommendations, and final decisions in these projects are my own work, and AI served as a support tool that helped me learn and communicate more clearly.<br>
 
 <br>
-Projects completed in this course:<br>
+<b>Projects completed in this course:</b><br>
 Project 1<br>
 Project 2<br>
 Project 3<br>
