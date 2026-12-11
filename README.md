@@ -21,7 +21,7 @@ Module 7 brought these ideas together in an enterprise setting, covering task au
 - Working with AI tools: writing structured prompts, reviewing AI-generated code, and checking outputs before I rely on them<br>
 
 <br>
-**How these projects prepare me for real-world ML tasks**<br>
+<b>How these projects prepare me for real-world ML tasks</b><br>
 These projects followed the same steps I would use on a real job: define the business question, prepare the data, build and test a model, check whether the results are reliable, and explain what they mean. The simulations taught me to report risk as a range of outcomes instead of a single number. The clustering and automation projects showed how models can support marketing, operations, and finance teams. The drift monitoring project taught me that a model that works today can lose accuracy over time, so it needs regular checks. Together, these skills prepare me for ML and analytics roles where I need to build models, explain them clearly, and keep them working in production.<br>
 
 <br>
